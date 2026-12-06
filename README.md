@@ -23,25 +23,25 @@
 
 ### <div>🗄️Database🗄️</div>
 <div>
-<img src="https://img.shields.io/badge/sqlite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/> <img src="https://img.shields.io/badge/mariadb-003545?style=for-the-badge&logo=mariadb&logoColor=white"/> <img src="https://img.shields.io/badge/mongoDB-47A248.svg?style=for-the-badge&logo=mongodb&logoColor=ffffff" /> <img src="https://img.shields.io/badge/redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/> <img src="https://img.shields.io/badge/supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"> <img src="https://img.shields.io/badge/firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white"/>
+<img src="https://img.shields.io/badge/postgresql-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/pgvector-4169E1?style=for-the-badge&logo"/> <img src="https://img.shields.io/badge/prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/> <img src="https://img.shields.io/badge/sqlite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/> <img src="https://img.shields.io/badge/mariadb-003545?style=for-the-badge&logo=mariadb&logoColor=white"/> <img src="https://img.shields.io/badge/mongoDB-47A248.svg?style=for-the-badge&logo=mongodb&logoColor=ffffff" /> <img src="https://img.shields.io/badge/redis-DC382D?style=for-the-badge&logo=redis&logoColor=white"/> <img src="https://img.shields.io/badge/supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"> <img src="https://img.shields.io/badge/firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white"/>
 </div>
 <br/>
 
 ### <div>🤖AI / LLM🤖</div>
 <div>
- <img src="https://img.shields.io/badge/rag-000000?style=for-the-badge&logo"/> <img src="https://img.shields.io/badge/embedding-000000?style=for-the-badge&logo"/> <img src="https://img.shields.io/badge/vector%20search-000000?style=for-the-badge&logo"/> <img src="https://img.shields.io/badge/hybrid%20search-000000?style=for-the-badge&logo"/> <img src="https://img.shields.io/badge/langchain-45A1FC?style=for-the-badge&logo=langchain&logoColor=white"/> <img src="https://img.shields.io/badge/langgraph-45A1FC?style=for-the-badge&logo=langgraph&logoColor=white"/> <img src="https://img.shields.io/badge/mcp-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white"/> <img src="https://img.shields.io/badge/a2a-000000?style=for-the-badge&logo"/> <img src="https://img.shields.io/badge/pytorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/onnx-005CED?style=for-the-badge&logo=onnx&logoColor=white"/>
+ <img src="https://img.shields.io/badge/rag-000000?style=for-the-badge&logo"/> <img src="https://img.shields.io/badge/embedding-000000?style=for-the-badge&logo"/> <img src="https://img.shields.io/badge/vector%20search-000000?style=for-the-badge&logo"/> <img src="https://img.shields.io/badge/hybrid%20search-000000?style=for-the-badge&logo"/> <img src="https://img.shields.io/badge/langchain-45A1FC?style=for-the-badge&logo=langchain&logoColor=white"/> <img src="https://img.shields.io/badge/langgraph-45A1FC?style=for-the-badge&logo=langgraph&logoColor=white"/> <img src="https://img.shields.io/badge/mcp-000000?style=for-the-badge&logo=modelcontextprotocol&logoColor=white"/> <img src="https://img.shields.io/badge/a2a-000000?style=for-the-badge&logo"/> <img src="https://img.shields.io/badge/pytorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/onnx%20runtime-005CED?style=for-the-badge&logo=onnx&logoColor=white"/> <img src="https://img.shields.io/badge/claude%20api-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
 </div>
 <br/>
 
 ### <div>🧪Test / CI🧪</div>
 <div>
- <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/> <img src="https://img.shields.io/badge/ruff-D7FF64?style=for-the-badge&logo=ruff&logoColor=black"/> <img src="https://img.shields.io/badge/github%20actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
+ <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white"/> <img src="https://img.shields.io/badge/ruff-D7FF64?style=for-the-badge&logo=ruff&logoColor=black"/> <img src="https://img.shields.io/badge/vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white"/> <img src="https://img.shields.io/badge/playwright-2EAD33?style=for-the-badge&logo"/> <img src="https://img.shields.io/badge/github%20actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
 </div>
 <br/>
 
 ### <div>☁️Infra / Monitoring☁️</div>
 <div>
-  <img src="https://img.shields.io/badge/vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"> <img src="https://img.shields.io/badge/cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/> <img src="https://img.shields.io/badge/cuda-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/> <img src="https://img.shields.io/badge/zabbix-D40000?style=for-the-badge&logo"/>
+  <img src="https://img.shields.io/badge/docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/> <img src="https://img.shields.io/badge/vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"> <img src="https://img.shields.io/badge/cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/> <img src="https://img.shields.io/badge/cuda-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/> <img src="https://img.shields.io/badge/zabbix-D40000?style=for-the-badge&logo"/>
 </div>
 <br/>
 
